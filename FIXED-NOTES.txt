@@ -1,0 +1,18 @@
+FIXED WITHOUT CHANGING THE PORTFOLIO VIEW
+=========================================
+
+- Fixed backend server syntax and route structure.
+- Fixed missing body-parser import.
+- Fixed SQL Server configuration logic.
+- Fixed broken INSERT query and res.json response.
+- Added working POST /api/contact endpoint.
+- Added contact form submit logic in script.js.
+- Added success/error feedback without redesigning the form.
+- Added automatic local JSON storage fallback if SQL Server is unavailable.
+- Added SQL Server auto database/table setup when msnodesqlv8 is available.
+- Server now serves the existing portfolio at http://localhost:3000.
+- Removed duplicate script.js include only; no visual design changes were made.
+- Added START-SERVER.bat for easier startup on Windows.
+
+Contact messages fallback file:
+portfolio-backend/data/contact-messages.json
