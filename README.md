@@ -12,7 +12,7 @@ I’m **Thisara Chamara Jayarathna**, a web developer and brand identity designe
 | --- | --- |
 | [Daddy’s Place](https://daddysplace.lk/) | Diners can choose extras and see the updated total before they order on mobile. |
 | [ToolsToMe](https://toolstome.com/) | A split view keeps the original JSON beside the formatted result so developers can compare them as they edit. |
-| [Eight homepage concepts](https://www.behance.net/gallery/260502417/Web-Design-Eight-Homepage-Concepts) | Eight mockups explore how the first screen guides visitors toward actions such as booking an inspection or requesting a wholesale quote. |
+| [20 websites, 21 screens](https://www.behance.net/gallery/260502417/Web-Design-Development-20-Websites-21-Screens) | Browser screenshots of the actual sites, including two versions of the KDR Global Trading homepage. |
 
 ## Brand identity and motion
 
