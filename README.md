@@ -2,7 +2,7 @@
 
 I’m **Thisara Chamara Jayarathna**, a web developer and brand identity designer based in Sri Lanka. I build websites, design logos and animate brand identities.
 
-[Studio website](https://thisaraconcepts.tcjayarathna7.workers.dev/) · [Behance portfolio](https://www.behance.net/thisaraconcepts) · [LinkedIn](https://www.linkedin.com/in/thisara-concept/)
+[Behance portfolio](https://www.behance.net/thisaraconcepts) · [LinkedIn](https://www.linkedin.com/in/thisara-concept/)
 
 ## Selected web projects
 
