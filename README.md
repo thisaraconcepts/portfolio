@@ -2,7 +2,7 @@
 
 I’m **Thisara Chamara Jayarathna**, a web developer and brand identity designer based in Sri Lanka. I build websites, design logos and animate brand identities.
 
-[Behance portfolio](https://www.behance.net/thisaraconcepts) · [LinkedIn](https://www.linkedin.com/in/thisara-concept/)
+[Studio website](https://thisaraconcepts.tcjayarathna7.workers.dev/) · [Behance portfolio](https://www.behance.net/thisaraconcepts) · [LinkedIn](https://www.linkedin.com/in/thisara-concept/)
 
 ## Selected web projects
 
@@ -20,6 +20,10 @@ I’m **Thisara Chamara Jayarathna**, a web developer and brand identity designe
 - [Service brands and monograms](https://www.behance.net/gallery/260485887/Logo-Collection-21-Service-Brands-Monograms) · Letterforms and symbols
 - [Packaging and retail lettering](https://www.behance.net/gallery/260486125/Logo-Collection-22-Packaging-Retail-Lettering) · Wordmarks for products and shops
 - [Eleven animated brand reveals](https://www.behance.net/gallery/260449967/Logo-Motion-01-Eleven-Brand-Reveals) · Logo animation
+
+## Work with me
+
+[Web design](https://www.behance.net/thisaraconcepts/services/952107/Web-Design-Development) · [Logo design and branding](https://www.behance.net/thisaraconcepts/services/165129/Logo-Design-Brand-Identity) · [Logo animation](https://www.behance.net/thisaraconcepts/services/952111/Logo-Animation-Motion-Graphics)
 
 ## About this repository
 
